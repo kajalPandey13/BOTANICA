@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbars to match light aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4f3f2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d8d6d4;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b0aeac;
+}
+
+/* Light organic Grid Background Overlay */
+.futuristic-grid {
+  background-size: 50px 50px;
+  background-image: 
+    linear-gradient(to right, rgba(22, 163, 74, 0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 163, 74, 0.015) 1px, transparent 1px);
+}
+
+/* Glassmorphism Card Style - Light mode Pinterest Card */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.04), 0 4px 12px -5px rgba(0, 0, 0, 0.01);
+}
+
+.glass-panel-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(255, 255, 255, 0.98);
+  border-color: rgba(22, 163, 74, 0.15);
+  box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.07), 0 8px 20px -5px rgba(0, 0, 0, 0.02);
+  transform: translateY(-4px);
+}
+
+/* Premium Soft Glow Buttons */
+.btn-glow-emerald {
+  box-shadow: 0 4px 14px 0 rgba(22, 163, 74, 0.15);
+  transition: all 0.3s ease;
+}
+
+.btn-glow-emerald:hover {
+  box-shadow: 0 6px 20px 0 rgba(22, 163, 74, 0.3);
+}
+
+.btn-glow-amber {
+  box-shadow: 0 4px 14px 0 rgba(245, 158, 11, 0.1);
+  transition: all 0.3s ease;
+}
+
+.btn-glow-amber:hover {
+  box-shadow: 0 6px 20px 0 rgba(245, 158, 11, 0.25);
+}
+
+/* Rotating Glow Effect */
+.glow-orb {
+  filter: blur(120px);
+  opacity: 0.15;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  animation: pulse-glow 4s ease-in-out infinite alternate;
+}
+
+@keyframes pulse-glow {
+  0% { transform: scale(1); opacity: 0.1; }
+  100% { transform: scale(1.1); opacity: 0.2; }
+}
+
+/* Premium Gradients */
+.text-gradient {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Validation Error Card Animations ── */
+
+/* Shake animation for the warning icon */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-3px); }
+  20%, 40%, 60%, 80% { transform: translateX(3px); }
+}
+
+.validation-shake {
+  animation: shake 0.6s ease-in-out 0.3s 1;
+}
+
+/* Fade + slide up entrance for cards */
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.validation-error-enter {
+  animation: fadeSlideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
