@@ -28,7 +28,7 @@ export default function Footer() {
 
           {/* Copyright details */}
           <div className="flex flex-col items-center md:items-end text-xxs text-slate-400 space-y-1">
-            <p>&copy; {currentYear} Botanica. All rights reserved.</p>
+            <p>&copy; {currentYear} BOTANICA. All rights reserved.</p>
             <p className="flex items-center">
               Made with <Heart className="h-3 w-3 text-red-500 mx-1 fill-red-500" /> for plant care.
             </p>
